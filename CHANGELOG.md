@@ -9,6 +9,19 @@ tagged release, 0.9.1. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.4.46] - 2026-12-26
+
+### Added
+
+- Claude Opus 5.6 and Claude Sonnet 5.6 are available as language model
+  options.
+
+### Changed
+
+- Claude Opus 4.5 was removed from the language model options, because
+  Anthropic deprecated the model.
+- A saved Claude Opus 4.5 selection falls back to the default model.
+
 ## [1.4.45] - 2026-11-14
 
 ### Added
@@ -547,6 +560,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Popup UI, an options page for the API key, and UI localization for
   English and Japanese.
 
+[1.4.46]: https://github.com/sh2/extension-summarize-translate-claude/releases/tag/v1.4.46
 [1.4.45]: https://github.com/sh2/extension-summarize-translate-claude/releases/tag/v1.4.45
 [1.4.44]: https://github.com/sh2/extension-summarize-translate-claude/releases/tag/v1.4.44
 [1.4.43]: https://github.com/sh2/extension-summarize-translate-claude/releases/tag/v1.4.43
